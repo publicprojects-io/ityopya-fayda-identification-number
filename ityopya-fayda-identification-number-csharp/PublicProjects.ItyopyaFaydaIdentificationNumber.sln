@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.ItyopyaFaydaIdentificationNumber", "src\PublicProjects.ItyopyaFaydaIdentificationNumber\PublicProjects.ItyopyaFaydaIdentificationNumber.csproj", "{D20473B5-E574-5728-89F4-DA193FEC2EA4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.ItyopyaFaydaIdentificationNumber.Tests", "tests\PublicProjects.ItyopyaFaydaIdentificationNumber.Tests\PublicProjects.ItyopyaFaydaIdentificationNumber.Tests.csproj", "{21E41060-DA28-56F5-8033-2BEE166654FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D20473B5-E574-5728-89F4-DA193FEC2EA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D20473B5-E574-5728-89F4-DA193FEC2EA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D20473B5-E574-5728-89F4-DA193FEC2EA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D20473B5-E574-5728-89F4-DA193FEC2EA4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21E41060-DA28-56F5-8033-2BEE166654FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21E41060-DA28-56F5-8033-2BEE166654FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21E41060-DA28-56F5-8033-2BEE166654FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21E41060-DA28-56F5-8033-2BEE166654FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18A59769-8B9E-510A-BC58-D038F442B6B8}
+	EndGlobalSection
+EndGlobal
