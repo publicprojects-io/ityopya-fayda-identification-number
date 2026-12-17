@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ityopya-fayda-identification-number"
+crate = "ityopya-fayda-identification-number"
+owner_team = "publicprojects-io/ityopya-fayda-identification-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "ኢትዮጵያ (Ītyōṗṗyā)"
+name_en = "Ethiopia"
+iso = "ET"
+
+[identifier]
+name = "Fayda Identification Number (FIN)"
+name_en = "Fayda Identification Number (FIN)"
+reference_title = "Fayda ID"
+reference_url = "https://en.wikipedia.org/wiki/Fayda_ID"
+description = "Twelve digits issued by the National ID Program (NIDP). The number encodes no personal attributes and no check-digit algorithm is published, so only the length and digits can be checked. Do not confuse it with the six-digit Fayda alternative number used to link bank accounts."
+where_found = "Sent by SMS when registration is complete, printed on the Fayda card, and asked for by banks and telecoms."
+format = "Twelve digits issued by the National ID Program (NIDP). The number encodes no personal attributes and no check-digit algorithm is published, so only the length and digits can be checked. Do not confuse it with the six-digit Fayda alternative number used to link bank accounts."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

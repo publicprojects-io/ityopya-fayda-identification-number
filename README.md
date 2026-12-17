@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/ityopya-fayda-identification-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/ityopya-fayda-identification-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/ityopya-fayda-identification-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Fayda ID](https://en.wikipedia.org/wiki/Fayda_ID)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`ityopya-fayda-identification-number-c`](ityopya-fayda-identification-number-c/) | [README](ityopya-fayda-identification-number-c/README.md) | [spec](ityopya-fayda-identification-number-c/spec/index.md) |
-| C++ | [`ityopya-fayda-identification-number-cpp`](ityopya-fayda-identification-number-cpp/) | [README](ityopya-fayda-identification-number-cpp/README.md) | [spec](ityopya-fayda-identification-number-cpp/spec/index.md) |
-| C# | [`ityopya-fayda-identification-number-csharp`](ityopya-fayda-identification-number-csharp/) | [README](ityopya-fayda-identification-number-csharp/README.md) | [spec](ityopya-fayda-identification-number-csharp/spec/index.md) |
-| Elixir | [`ityopya-fayda-identification-number-elixir`](ityopya-fayda-identification-number-elixir/) | [README](ityopya-fayda-identification-number-elixir/README.md) | [spec](ityopya-fayda-identification-number-elixir/spec/index.md) |
-| Go | [`ityopya-fayda-identification-number-go`](ityopya-fayda-identification-number-go/) | [README](ityopya-fayda-identification-number-go/README.md) | [spec](ityopya-fayda-identification-number-go/spec/index.md) |
-| Java | [`ityopya-fayda-identification-number-java`](ityopya-fayda-identification-number-java/) | [README](ityopya-fayda-identification-number-java/README.md) | [spec](ityopya-fayda-identification-number-java/spec/index.md) |
-| JavaScript | [`ityopya-fayda-identification-number-javascript`](ityopya-fayda-identification-number-javascript/) | [README](ityopya-fayda-identification-number-javascript/README.md) | [spec](ityopya-fayda-identification-number-javascript/spec/index.md) |
-| Kotlin | [`ityopya-fayda-identification-number-kotlin`](ityopya-fayda-identification-number-kotlin/) | [README](ityopya-fayda-identification-number-kotlin/README.md) | [spec](ityopya-fayda-identification-number-kotlin/spec/index.md) |
-| PHP | [`ityopya-fayda-identification-number-php`](ityopya-fayda-identification-number-php/) | [README](ityopya-fayda-identification-number-php/README.md) | [spec](ityopya-fayda-identification-number-php/spec/index.md) |
-| Python | [`ityopya-fayda-identification-number-python`](ityopya-fayda-identification-number-python/) | [README](ityopya-fayda-identification-number-python/README.md) | [spec](ityopya-fayda-identification-number-python/spec/index.md) |
-| Ruby | [`ityopya-fayda-identification-number-ruby`](ityopya-fayda-identification-number-ruby/) | [README](ityopya-fayda-identification-number-ruby/README.md) | [spec](ityopya-fayda-identification-number-ruby/spec/index.md) |
-| Rust | [`ityopya-fayda-identification-number-rust`](ityopya-fayda-identification-number-rust/) | [README](ityopya-fayda-identification-number-rust/README.md) | [spec](ityopya-fayda-identification-number-rust/spec/index.md) |
-| Swift | [`ityopya-fayda-identification-number-swift`](ityopya-fayda-identification-number-swift/) | [README](ityopya-fayda-identification-number-swift/README.md) | [spec](ityopya-fayda-identification-number-swift/spec/index.md) |
-| TypeScript | [`ityopya-fayda-identification-number-typescript`](ityopya-fayda-identification-number-typescript/) | [README](ityopya-fayda-identification-number-typescript/README.md) | [spec](ityopya-fayda-identification-number-typescript/spec/index.md) |
-| Zig | [`ityopya-fayda-identification-number-zig`](ityopya-fayda-identification-number-zig/) | [README](ityopya-fayda-identification-number-zig/README.md) | [spec](ityopya-fayda-identification-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/ityopya-fayda-identification-number`](https://github.com/publicprojects-io/ityopya-fayda-identification-number),
+administered by the `publicprojects-io/ityopya-fayda-identification-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
