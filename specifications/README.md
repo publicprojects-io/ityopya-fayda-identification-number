@@ -1,7 +1,7 @@
 ---
 title: "ityopya-fayda-identification-number-with-specifications"
 identifier: ityopya-fayda-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Fayda Identification Number (FIN) (Ethiopia)"
 identifier: ityopya-fayda-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `ityopya-fayda-identification-number` of `generator/defs/ityopya-fayda-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `ityopya-fayda-identification-number` of `ityopya-fayda-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ityopya-fayda-identification-number`](https://github.com/publicprojects-io/ityopya-fayda-identification-number/tree/main/implementations/rust).

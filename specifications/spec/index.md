@@ -1,7 +1,7 @@
 ---
 title: "Specification: Fayda Identification Number (FIN) (Ethiopia)"
 identifier: ityopya-fayda-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Fayda Identification Number (FIN) |
 | Country | Ethiopia (ኢትዮጵያ (Ītyōṗṗyā)), ISO 3166 code `ET` |
 | Slug | `ityopya-fayda-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ityopya-fayda-identification-number`](https://github.com/publicprojects-io/ityopya-fayda-identification-number/tree/main/implementations/rust) (Rust) |
 
